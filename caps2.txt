@@ -1,0 +1,1 @@
+argument --output_format: invalid choice: &#x27;table&#x27; (choose from json, text)

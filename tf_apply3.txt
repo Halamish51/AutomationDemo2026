@@ -1,0 +1,28 @@
+[0m[1mfabric_workspace.demo_test: Refreshing state... [id=c997627b-f9cc-4d38-a451-f51427189fbd][0m
+[0m[1mdata.fabric_capacity.trial: Reading...[0m[0m
+[0m[1mdata.fabric_capacity.trial: Read complete after 9s [id=8d00aea9-eccd-4704-9702-28b5da9e084b][0m
+[0m[1mfabric_workspace.demo: Refreshing state... [id=c64a8c7f-8ab9-460d-93c6-10dd12de4319][0m
+
+[0m[1m[31mPlanning failed.[0m[1m Terraform encountered an error while generating this plan.[0m
+
+[0m[33m╷[0m[0m
+[33m│[0m [0m[1m[33mWarning: [0m[0m[1m'Connection' preview mode[0m
+[33m│[0m [0m
+[33m│[0m [0m[0m  with fabric_connection.adls_gen2,
+[33m│[0m [0m  on main.tf line 21, in resource "fabric_connection" "adls_gen2":
+[33m│[0m [0m  21: resource "fabric_connection" "adls_gen2" [4m{[0m[0m
+[33m│[0m [0m
+[33m│[0m [0mThe 'Connection' behavior may change in future releases without notice or
+[33m│[0m [0mcompatibility guarantees.
+[33m│[0m [0m
+[33m│[0m [0m(and one more similar warning elsewhere)
+[33m╵[0m[0m
+[31m╷[0m[0m
+[31m│[0m [0m[1m[31mError: [0m[0m[1mMissing connection parameter key[0m
+[31m│[0m [0m
+[31m│[0m [0m[0m  with fabric_connection.adls_gen2,
+[31m│[0m [0m  on main.tf line 21, in resource "fabric_connection" "adls_gen2":
+[31m│[0m [0m  21: resource "fabric_connection" "adls_gen2" [4m{[0m[0m
+[31m│[0m [0m
+[31m│[0m [0mThe required connection parameter 'path' is missing.
+[31m╵[0m[0m
